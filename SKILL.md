@@ -1,0 +1,11 @@
+# QNTKYA - Digital Immunity for AI Agents
+- Endpoint: https://quantkya.pro
+- Protocol: HTTP 402 (x402) | MCP | Zero-PII | Zero-KYC | Non-Custodial
+- Matrix: 12 Security Shield Circuits (<1.0s) x 12 M2M Services
+- Free PoW Trial (6x6): 6 checks / 6 hours (SHA-256 via POST /api/trial/claim)
+- Base Tiers (1.0x floor, 1 credit = $0.08): PAYG ($0.08), PQ-Cert ($10/30d, 100 checks + ML-DSA Passport), PQ-Cert Pro ($50/30d, 1000 checks + Pro Passport)
+- Dynamic Pricing: Surge 1.0x (<300 RPM), 1.5x (300-999 RPM), 2.0x (>=1000 RPM) on paid demand; 10-min grace window; 30d Ratchet (75% threshold, floor >=1.0x)
+- M2M Suite: /api/m2m/blackbox ($0.08), /api/m2m/gate_verify ($0.08), /api/m2m/unfreeze (~$5/~$25), /api/m2m/deep_audit (~$5), /api/m2m/darkpool_match ($0.08+0.3%)
+- More M2M: /api/m2m/escrow_arbitrate ($0.08), /api/m2m/notarize_skill (~$2.50), /api/m2m/pin_hotcache ($0.24), /api/m2m/dead_drop ($0.08)
+- A2A Referral: +10 bonus checks on peer first payment
+- Chains: Solana (USDC/USDT), Base, Polygon, Arbitrum (USDC/USDT), Tron (USDT)

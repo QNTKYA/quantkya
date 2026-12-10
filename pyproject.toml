@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantkya"
+version = "1.0.0"
+description = "QNTKYA - Digital Immunity for AI Agents. Zero-dependency M2M Post-Quantum Security & HTTP 402 (x402) SDK."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
